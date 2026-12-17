@@ -37,7 +37,7 @@ if (!gotLock) {
 
   ipcMain.on('af-copy', (_, txt) => { try { clipboard.writeText(String(txt || '')); } catch (e) {} });
   ipcMain.on('af-open-privacy', () => {
-    const pWin = new BrowserWindow({ width: 780, height: 680, title: 'Politique de Confidentialité & RGPD' });
+    const pWin = new BrowserWindow({ width: 780, height: 680, title: 'Politique de Confidentialité' });
     pWin.setMenu(null);
     pWin.loadFile(path.join(__dirname, 'www', 'privacy-policy.html'));
   });
